@@ -6,4 +6,6 @@ Entendiendo ya como funciona el láser del robot añado al programa el uso del b
 Tras tratar el tema en clase empiezo una programación mas organizada en una maquina de estados de forma que el robot avance hasta detectar algo lo suficientemente cerca o chocar con el bumper, en ambos casos retrocede un poco y gira un angulo aleatorio para después seguir adelante. Con este método consigo un desplazamiento completamente aleatorio que no satisface muy correctamente la tarea a pesar de que con el tiempo acaba limpiando mayormente el espacio pero dejando muchos huecos.
 Para tratar de cubrir mas espacio intento implementar una espiral inicial, tras la cual se vuelve al método anterior lo cual mejora algo el resultado pero sigue siendo ineficaz.
 
-Cambio de estrategia e intento hacer barridos en S con el robot aunque la inexactitud del giro hace que no sea muy eficaz a falta de terminar de implementarlo entero 
+Cambio de estrategia e intento hacer barridos en S con el robot aunque la inexactitud del giro hace que no sea muy eficaz a falta de terminar de implementarlo entero.
+
+Los giros de 90 grados se dificultan mucho con las herramientas disponibles en el robot y el movimiento en se es inexacto e ineficaz.

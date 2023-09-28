@@ -9,3 +9,13 @@ Para tratar de cubrir mas espacio intento implementar una espiral inicial, tras 
 Cambio de estrategia e intento hacer barridos en S con el robot aunque la inexactitud del giro hace que no sea muy eficaz a falta de terminar de implementarlo entero.
 
 Los giros de 90 grados se dificultan mucho con las herramientas disponibles en el robot y el movimiento en se es inexacto e ineficaz.
+
+Finalmente opto por una implementación aleatoria con espirales ya que los barridos en s no son eficaces por la cantidad de obstáculos del escenario y la poca información de la que dispone el robot.
+
+Para la decisión de cuando debía realizar las espirales empiezo con un método aleatorio completamente siempre que estuviera en el estado forward sin tener ninguna condición mas. con el fin de mejorar la eficacia de las espirales paso a comprobar que el robot lleve un determinado tiempo avanzado el cual es aleatorio entre unos valores escogidos a base de muchas pruebas en las que pude medir el rendimiento de varios rangos de tiempos. Ademas antes de hacer la espiral el robot comprueba no tener un obstáculo a menos de un metro en frente suyo para poder evitar ciertas espirales que eran poco útiles ya que según empezar el robot detectaba un obstáculo y se veía obligado a parar.
+
+
+Durante la implementación probé la idea de usar una variable que me permitiera saber el estado pasado para poder tomar mejores decisiones, como en el caso de la imagen en el que se establecía el estado anterior a forward si llevaba un determinado tiempo avanzando en ese estado de forma que al encontrar un obstáculo retrocediera y empezara una espiral ya que el tiempo avanzado hacia adelante indicaba que podía estar en una zona despejada.
+Tras varias pruebas con este añadido no fui capaz de conseguir una eficacia real ya que dependia mucho del escenario y esta mejora no marcaba una mejor casi emperoando la ejecucion del codigo al luchar contra la aleatoriedad 
+
+![Screenshot from 2023-09-28 13-23-08](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/d7caf619-f849-4a37-9275-b79810cee3f6)

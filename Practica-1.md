@@ -16,7 +16,8 @@ Para la decisión de cuando debía realizar las espirales empiezo con un método
 
 
 Durante la implementación probé la idea de usar una variable que me permitiera saber el estado pasado para poder tomar mejores decisiones, como en el caso de la imagen en el que se establecía el estado anterior a forward si llevaba un determinado tiempo avanzando en ese estado de forma que al encontrar un obstáculo retrocediera y empezara una espiral ya que el tiempo avanzado hacia adelante indicaba que podía estar en una zona despejada.
-![Screenshot from 2023-09-28 13-23-08](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/d7caf619-f849-4a37-9275-b79810cee3f6)
+![Screenshot from 2023-09-28 13-23-08](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/d7caf619-f849-4a37-9275-b79810cee3f6) 
+
 Tras varias pruebas con este añadido no fui capaz de conseguir una eficacia real ya que dependía mucho del escenario y esta mejora no marcaba una mejor casi empeorando la ejecución del código al luchar contra la aleatoriedad 
 
 En conclusión, para esta practica he optado por un método aleatorio con dirigido por una maquina de estados a la que he introducido algunos requisitos para crear un comportamiento que aunque aleatorio fuera capaz de tomar unas decisiones un poco mas ordenadas y eficaces que un código completamente aleatorio, llegando a conseguir puntuaciones de 80 con el tiempo suficiente.
@@ -35,6 +36,7 @@ https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/225219bb-5388-452
 
 https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/0f050bbc-213d-42c2-bdd4-d70a16e4c825
 
+[Screencast from 09-28-2023 12:57:21 PM.webm](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/7fb3d419-e89c-4e9c-aa5f-cf6ab746839c)
 
 
 

@@ -25,7 +25,6 @@ A continuación adjunto vídeos del inicio de la ejecución y de otros momentos 
 ![Screenshot from 2023-09-28 13-11-38](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/fa353fee-40d5-463e-aa38-00eb26ecf56b)
 
 
-Uploading Screencast from 09-28-2023 12_43_37 PM (online-video-cutter.com).mp4…
-
+/home/nicogmon/Downloads/Screencast from 09-28-2023 12_43_37 PM (online-video-cutter.com).mp4
 
 

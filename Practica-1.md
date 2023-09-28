@@ -33,6 +33,9 @@ Videos del resto de la prueba en las diferentes habitaciones o espacios:
 
 https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/225219bb-5388-4526-b6a8-03feb963cc6a
 
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/0f050bbc-213d-42c2-bdd4-d70a16e4c825
+
+
 
 
 

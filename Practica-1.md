@@ -25,8 +25,13 @@ A continuación adjunto vídeos del inicio de la ejecución y de otros momentos 
 ![Screenshot from 2023-09-28 13-11-38](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/fa353fee-40d5-463e-aa38-00eb26ecf56b)
 
 
+Video de los 3 primeros minutos:
 
 https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/0d107168-51a9-4155-bc85-73e3c2986ea2
+
+Videos del resto de la prueba en las diferentes habitaciones o espacios: 
+
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/225219bb-5388-4526-b6a8-03feb963cc6a
 
 
 

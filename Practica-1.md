@@ -22,5 +22,7 @@ Tras varias pruebas con este añadido no fui capaz de conseguir una eficacia rea
 En conclusión, para esta practica he optado por un método aleatorio con dirigido por una maquina de estados a la que he introducido algunos requisitos para crear un comportamiento que aunque aleatorio fuera capaz de tomar unas decisiones un poco mas ordenadas y eficaces que un código completamente aleatorio, llegando a conseguir puntuaciones de 80 con el tiempo suficiente.
 
 A continuación adjunto vídeos del inicio de la ejecución y de otros momentos de esta ultima prueba en la que considero que el robot consigue el mejor resultado he podido obtener con este método.
+![Screenshot from 2023-09-28 13-11-38](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/fa353fee-40d5-463e-aa38-00eb26ecf56b)
+
 
 

@@ -11,6 +11,7 @@ Para empezar con esta parte y familiarizarme con los controles de velocidad y lo
 una vez conocidos los valores que parecen controlables encontramos el problema de como controlar la velocidad angular necesaria que como se nos pide se soluciona con un controlador que nos dará el valor de velocidad angular en cuestión del error que tengamos.
 Para calcular dicho error escogemos una linea de pixeles y contamos cuantos de ellos pertenecen a linea y guardamos la posición de estos en un array, gracias al contador de pixeles obtenemos la posición en mitad del array y con esto la posición de la mitad de la linea.
 Nuestro error entonces sera este centro menos el centro de la imagen.
+
 Para el calculo del PID empiezo por un controlador solo proporcional que con una velocidad lineal muy baja consigue un buen resultado pero en un tiempo muy alto. Al probar a subir al velocidad ya necesito implementar la parte derivativa del PID y la parte integral para que ayude a reducir las oscilaciones en tramos donde el error es muy leve.
 
 

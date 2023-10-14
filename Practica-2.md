@@ -14,15 +14,18 @@ Nuestro error entonces sera la diferencia entre el centro de la imagen y el de l
 Esto aparte del desplazamiento nos servirá para saber en que dirección girar.  
 Para el calculo del PID empiezo por un controlador solo proporcional que con una velocidad lineal muy baja consigue un buen resultado pero en un tiempo muy alto. Al probar a subir al velocidad ya necesito implementar la parte derivativa del PID y la parte integral para que ayude a reducir las oscilaciones en tramos donde el error es muy leve.
 
-Tras conseguir un PID que controlaba medianamente bien con una velocidad lineal constante de 4, procedo a intentar bajar el tiempo aumneta esta velocidad, aun subiendo la velocidad a 5 me doy cuenta que el tiempo sigue sinedo muy alto y que con una velocidad de 6 los PID no son efectivos en las curvas y acaban oscilando mucho.  
+Tras conseguir un PID que controlaba medianamente bien con una velocidad lineal constante de 4, procedo a intentar bajar el tiempo aumenta esta velocidad, aun subiendo la velocidad a 5 me doy cuenta que el tiempo sigue siendo muy alto y que con una velocidad de 6 los PID no son efectivos en las curvas y acaban oscilando mucho.  
 
-LLegado a este punto intento implementar que el mismo controlador, rebaje también la velocidad lineal dependiendo del error pero el resultado obtenido no es nada bueno al llegar a las curvas y  el coche acaba chocando.  
+Llegado a este punto intento implementar que el mismo controlador, rebaje también la velocidad lineal dependiendo del error pero el resultado obtenido no es nada bueno al llegar a las curvas y  el coche acaba chocando.  
 Tras haber intentado esto y haber desistido por el mal funcionamiento decido controlar la velocidad identificando si el coche se encuentra o va a entrar en una curva dependiendo de un umbral de error máximo a partir del cual considero que el coche se encuentra en una curva o descontrolado y en el cual bajo manualmente la velocidad lineal a 4 y utilizo los valores de KP, KD y KI obtenidos en su momento.  
 El identificar las curvas me permite subir la velocidad en las rectas o en curvas poco pronunciadas consiguiendo ya tiempos bastante mejores.
 Aunque observo que detecta muy tarde el estado de curva y para solucionar esto obtengo un nuevo erro con el mismo procedimiento de antes pero habiendo subido mucho la linea de detección respecto a la imagen a pesar de que la primera linea de error ya la habia subido anteriormente para disminuir el tiempo de reacción ante las curvas.
-Tras compobrar que de esta manera funciona de manera bastante eficiente se me ocurre la idea de probar a obtener el error de una linea proxima a esta nueva añadida y tras ajustar un poco la posicion para no conseguir una reaccion muy prontia y exagerada consigo obtenerr el errro en un punto muy optimo y que me permite vueltas de 80-90 segundos con muy buena ejecucion.
+Tras comprobar que de esta manera funciona de manera bastante eficiente se me ocurre la idea de probar a obtener el error de una linea próxima a esta nueva añadida y tras ajustar un poco la posición para no conseguir una reacción muy pronta y exagerada consigo obtener el error en un punto muy optimo y que me permite vueltas de 80-90 segundos con muy buena ejecución.
 
-añadir perdidas de linea y errroes con la modificacion
+Con este último ajuste al probar en los diferentes circuitos me ocurre un error al perder la linea ya que si la curva es muy brusca la linea usada en la detección de curva falla obteniendo 0 pixeles habiendo perdido la linea y por tanto ocurría un error de indexacion al intentar acceder al array de pixeles.
+
+Tras arreglar este problema con unas condiciones arreglo también la situación de perdida de la linea omitiendo las lineas en las que se calcula el nuevo centro de la linea de forma que el PID utiliza el centro hallado en la iteración anterior hasta encontrar la linea de forma que el giro se mantiene en la dirección mas cercana a la linea.  
+Ademas a parte de ese sistema, en caso de que el coche empezara en una posición en la que no detecte la linea, o se chocara contra una pared el coche gira sobre si mismo buscando la linea, aunque esto, produce en ciertas situaciones un cambio en el sentido de la marcha por no poder saber la dirección en la que debe girar.
 
 
 

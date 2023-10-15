@@ -33,11 +33,14 @@ Finalmente teniendo en cuenta la ejecución de los 4 circuitos decido que la vel
 
 En este primer vídeo vemos la ejecución con velocidad 7 en el circuito simple:
 
-https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/30fa57ff-2dec-4ffb-bc42-b078b573b17c
+
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/4069e394-c5bf-43ae-af31-5cdc46f1d7a4
+
 
 En este otro vemos la ejecución con velocidad 8 en el circuito de Montreal donde se aprecia ya ese descontrol procedente de los cambios de velocidad:
 
-https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/3e88532f-bff9-42d8-be16-73ebc24a0b97
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/c304696d-71db-43c4-bb35-bf6670b38f37
+
 
 Como se ve, en curvas rápidas o no pronunciadas el coche no es capaz de realizar bien los giros, atribuyo esto a  los cambios entre velocidades de curve y de recta, haciendo que el coche se descontrole. A pesar de que por lo general vuelve a recuperar la linea y a controlarse, no me parece que sea una buena reacción y en un robot real seria inaceptable.
 

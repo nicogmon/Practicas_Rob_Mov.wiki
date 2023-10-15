@@ -24,8 +24,10 @@ Tras comprobar que de esta manera funciona de manera bastante eficiente se me oc
 
 Con este último ajuste al probar en los diferentes circuitos me ocurre un error al perder la linea ya que si la curva es muy brusca la linea usada en la detección de curva falla obteniendo 0 pixeles habiendo perdido la linea y por tanto ocurría un error de indexacion al intentar acceder al array de pixeles.
 
-Tras arreglar este problema con unas condiciones arreglo también la situación de perdida de la linea omitiendo las lineas en las que se calcula el nuevo centro de la linea de forma que el PID utiliza el centro hallado en la iteración anterior hasta encontrar la linea de forma que el giro se mantiene en la dirección mas cercana a la linea.  
+Tras arreglar este problema con unas condiciones soluciono también la situación de perdida de la linea, omitiendo las lineas en las que se calcula el nuevo centro de la linea, de forma que el PID utiliza el centro hallado en la iteración anterior hasta encontrar la linea de forma que el giro se mantiene en la dirección mas cercana a la linea.  
 Ademas a parte de ese sistema, en caso de que el coche empezara en una posición en la que no detecte la linea, o se chocara contra una pared el coche gira sobre si mismo buscando la linea, aunque esto, produce en ciertas situaciones un cambio en el sentido de la marcha por no poder saber la dirección en la que debe girar.
 
+Ultimando detalles en los últimos días he probado a aumentar las velocidades sobretodo en rectas ya que en curvas es difícil poder utilizar una velocidad mayor que 5, aquí me encuentro el principal problema de que la diferencia entre la velocidad en recta y en curva es muy bruscas y en curvas largas como la del circuito simple en las que se consigue reducir muy bien el error va cambiando entre ambos estados muy frecuentemente y el coche avanza de forma irregular y con pequeñas oscilaciones.  
 
+Finalmente teniendo en cuenta la ejecución de los 4 circuitos decido que la velocidad lineal adecuada para las rectas es de 7 para evitar estos cambios bruscos y oscilaciones y en curvas muy seguidas evitar perder el control por la alta velocidad de entrada.
 

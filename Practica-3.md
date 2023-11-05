@@ -25,5 +25,11 @@ Para solucionarlos he implementado diferentes medidas como han sido que si la di
 
 Para nuestro segundo problema aumento la distancia de alcance a 2 metros de forma que pase lo suficientemente cerca de los puntos como para que se considere que los ha alcanzado pero evitando tener que alcanzar tanta precisión que obligaba al coche a ir muy despacio cuando se acercaba al punto debida la poca fuerza de atracción. Por tanto priorizo el que el coche consiga ir de manera fluida y navegando sin chocar con ningún obstáculo y sin detenerse mucho ni generar cambios tan bruscos de velocidades, a pesar de que podría bajar la velocidad distancia de detección un poco mas pero con una peor ejecución.
 
+Para el ultimo problema que habíamos detectado en el que el coche reaccionaba tarde o lento a un objeto normalmente que se encontraba justo de frente a el considero que si la componerte x de la fuerza de repulsión es mayor a 0.7 el obstáculo esta muy cerca y reduzco la componente x de la fuerza resultante, y por tanto su velocidad lineal, a la mitad para permitir que el coche pueda esquivarlo sin chocar.
+
+Por último añado otra pequeña medida para que en caso de que la fuerza lineal total que obtenemos sea muy baja normalmente por casos como el anterior en el que nos encontramos un obstáculo en la misma dirección que nuestro objetivo obligo al coche a seguir avanzando aumentando su componente x en 1 y multiplicando la componente y de repulsión por 2 para favorecer que avance lento y esquive el obstáculo.
+
+Para finalizar dejo un vídeo de la ejecución del coche:
+
 
 

@@ -11,7 +11,8 @@ En este otro caso los factores de ajuste son bstante grandes ya que los valores 
 
 Para obtener una fuerza resultante que nos sirva para manejar la velocidad lineal y angular sumamos ambas fuerzas y en mi caso en la componente x de la fuerza media le sumo 1 para intentar que siempre tenga como mínimo velocidad lineal de 1 así en caso de bloqueo por fuerzas iguales pueda seguir avanzando y no quedarse bloqueado.
 
-Con este calculo de fuerzas conseguimos obtener una imagen simulada de las fuerzas que ira cambiando al encontrarse los diferentes objetos:
+Con este calculo de fuerzas conseguimos obtener una imagen simulada de las fuerzas que ira cambiando al encontrarse los diferentes objetos:  
+
 [Screencast from 11-05-2023 11:53:56 AM.webm](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/958264e1-278a-4bb5-bdca-e74131293ec7)
 
 

@@ -1,4 +1,4 @@
-Practica 2: Obstacle avoidance
+Practica 3: Obstacle avoidance
 
 Para abordar esta practica nos proponen utilizar navegación local con VFF (Virtual Force Field), basado en usar fuerzas de atracción y repulsión para controlar el movimiento del formula 1.  
   

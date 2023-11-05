@@ -31,5 +31,10 @@ Por último añado otra pequeña medida para que en caso de que la fuerza lineal
 
 Para finalizar dejo un vídeo de la ejecución del coche:
 
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/78f0052a-4e97-489e-877f-df0d398d8eef
+
+
+
+
 
 

@@ -13,8 +13,12 @@ Para esta tarea hemos seguido la siguiente estrategia:
 
 En el código para una mejor representación normalizamos los valores del grid, para ello utilizo una copia del grid original quito el relleno de todos los obstáculos y normalizo todos los valores de forma que estén comprendidos ente 0 y 255 y se pueda ver de una forma mucho mas clara el gradiente.
 
-Una vez conseguido el gradiente debemos navegar sobre el para alcanzar nuestro objetivo. 
+Una vez conseguido el gradiente debemos navegar sobre el para alcanzar nuestro objetivo.  
+  
 Para ello utilizo la técnica VFF en este caso solo contando con el vector de atracción determinado por las posiciones del nodo de menor coste en el alcance del coche y la posición del coche.  
+
 Para la obtención de estos nodos que nos guiaran durante el trayecto, seguimos la siguientes estrategia:  
-Teniendo como base la posición del coche se exploran los nodos en el rango de un cuadrado hueco de 5x5 y se comparan quedándonos siempre con el menor de esta forma determinamos el nodo que mas cerca estará del objetivo según nuestro gradiente y podremos avanzar hacia el acercándonos así a nuestro objetivo final. durante este proceso no tratamos de alcanzar el nodo que hemos elegido si no que comprobamos constantemente la posición del coche y si ese sigue siendo el nodo mas cercano de forma que cuando el coche avanza el nodo cambie y siga avanzo en la dirección sin tener que preocuparse por si ha alcanzado el subjetivo propuesto al vff.  
+  
+Teniendo como base la posición del coche se exploran los nodos en el rango de un cuadrado hueco de 5x5, y se comparan quedándonos siempre con el menor, de esta forma determinamos el nodo que mas cerca estará del objetivo según nuestro gradiente, y podremos avanzar hacia el acercándonos así a nuestro objetivo final.  
+Durante este proceso no tratamos de alcanzar el nodo que hemos elegido si no que comprobamos constantemente la posición del coche y si ese sigue siendo el nodo mas cercano, de forma que cuando el coche avanza el nodo cambie y siga avanzo en la dirección sin tener que preocuparse por si ha alcanzado el subjetivo propuesto al vff.  
 Ademas esta técnica nos permite reaccionar en caso de que hubiera lago que nos desvara de nuestro camino permitiendo al coche recuperarse, al contrario de lo que pasaría si siguiéramos una ruta absoluta calculada previamente 

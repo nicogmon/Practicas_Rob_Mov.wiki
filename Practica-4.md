@@ -32,16 +32,10 @@ Por ora parte, al ver que este método no era nada efectivo decidí directamente
 
 
 
-https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/a2a6cacc-2727-4e73-992f-9fbb21d22e41
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/e31e0c52-3ddb-4bf2-b280-b47f562a36c1
 
 
 
-
-https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/8342d25c-f998-4c3f-bd3b-c7271554a463
-
-
-
-
-[Screencast from 12-04-2023 07:41:10 PM.webm](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/e0e510f5-b603-457f-9dae-565e2fe83b9a)
+[recorrido3.webm](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/d4517a17-e362-4f5e-99a2-60dfb4ebb0d9)
 
 

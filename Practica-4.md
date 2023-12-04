@@ -29,7 +29,7 @@ En la fase de navegación he ido probando distintas estrategias variando el rang
   
 Por ora parte, al ver que este método no era nada efectivo decidí directamente limitar a partir de ciertos valores, así podría evitar fuerzas y velocidades muy grandes, esta solución parecía ser satisfactoria pero aun generaba muchas oscilaciones porque perdía un poco de reactividad, al no dejar que el coche actuara de la manera que requería esta navegación tan reactiva e instantánea por tanto finalmente decido deslimitar la velocidad, a pesar de que en alguno giros llega a pasar cerca de algunas esquinas pero no llegando a chocar gracias al engorde de las paredes.   
 
-
+VOLVER A GRABAR VIDEO 1
 
 
 https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/e31e0c52-3ddb-4bf2-b280-b47f562a36c1

@@ -13,6 +13,12 @@ Para esta tarea hemos seguido la siguiente estrategia:
 
 En el código para una mejor representación normalizamos los valores del grid, para ello utilizo una copia del grid original quito el relleno de todos los obstáculos y normalizo todos los valores de forma que estén comprendidos ente 0 y 255 y se pueda ver de una forma mucho mas clara el gradiente.
 
+Aquí un ejemplo de grid donde se ve el objetivo en negro y partiendo de ahí el gradiente de color hasta llegar a blanco indicando el aumento de distancia hasta el objetivo y por tanto coste mayor.
+
+![Screenshot from 2023-12-05 15-30-59](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/0d94805c-3dd8-4330-8c40-1fe088bc99c6)
+
+
+
 Una vez conseguido el gradiente debemos navegar sobre el para alcanzar nuestro objetivo.  
   
 Para ello utilizo la técnica VFF en este caso solo contando con el vector de atracción determinado por las posiciones del nodo de menor coste en el alcance del coche y la posición del coche.  

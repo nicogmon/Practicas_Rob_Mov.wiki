@@ -30,7 +30,8 @@ En la fase de navegación he ido probando distintas estrategias variando el rang
 Por ora parte, al ver que este método no era nada efectivo decidí directamente limitar a partir de ciertos valores, así podría evitar fuerzas y velocidades muy grandes, esta solución parecía ser satisfactoria pero aun generaba muchas oscilaciones porque perdía un poco de reactividad, al no dejar que el coche actuara de la manera que requería esta navegación tan reactiva e instantánea por tanto finalmente decido deslimitar la velocidad, a pesar de que en alguno giros llega a pasar cerca de algunas esquinas pero no llegando a chocar gracias al engorde de las paredes.   
 
 En el primer vídeo podemos ver todo el proceso aunque evito mostrar muchas veces el grid para que el proceso dure considerablemente menos,
-he realizado 4 vídeos con distintos objetivos en partes muy diferentes del mapa y que le obligan a coger diferentes rutas y tipos de curvas mas cerradas y o mas graduales viendo que el coche responde de manera correcta ante cualquier estimulo.
+he realizado 4 vídeos con distintos objetivos en partes muy diferentes del mapa y que le obligan a coger diferentes rutas y tipos de curvas mas cerradas y o mas graduales viendo que el coche responde de manera correcta ante cualquier estimulo.  
+En el resto de vídeos se omite el proceso de engordado de paredes para evitar tiempos muy largos.
 
 
 [recorrido_1.webm](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/26e7e894-7daf-4b0c-af20-bbd6a745bc9f)

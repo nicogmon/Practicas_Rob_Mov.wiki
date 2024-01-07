@@ -23,6 +23,10 @@ En primer lugar se nos dio un mapa reducido que disminuía el tiempo de computo 
 Dada esta situación y para poder aumentar la cantidad de partículas usamos la biblioteca de multiprocessing de python que permite simular el uso de thread a traves de paralelismo.  
 En mi caso he usado esta herramienta solo para el computo, para evitar el paso de múltiples argumentos a los procesos que dificultaba mas su uso y solo con esto conseguí ya un buen funcionamiento de la localización. Mas tarde intente utilizar de nuevo esta herramienta para la comparación de los láseres pero el coste de crear estos "hilos" era mayor que el coste de comparar dichos láseres y ralentizaba el funcionamiento de la practica.
 
-https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/2af5784f-fbd9-45dc-ba8d-bba2984f59ab
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/2af5784f-fbd9-45dc-ba8d-bba2984f59ab  
 
+En este primer video observamos el caso ideal en el que una particula se genera cercana y bien orientada y por tanto el tiempo de localizacion es bastante bajo.
 
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/5a7ce3d7-b5fc-43ef-8fdc-fe45d4ba3685
+
+En el segundo vídeo la partículas ya no están en posiciones tan ideales y por tanto tarda mas en localizarse pero poco a poco se van re localizando y llegando al objetivo 

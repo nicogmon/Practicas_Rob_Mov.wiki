@@ -1,0 +1,5 @@
+## Practica 5: MonteCarlo laser-based robot localization
+
+Para el desarrollo de esta práctica, nos hemos centrado principalmente en la implementación del algoritmo de Monte Carlo para la localización, utilizando el sensor láser del robot y métodos probabilísticos. Este algoritmo se basa en el concepto de mantener un conjunto de partículas (hipótesis) que representan posibles ubicaciones del robot en el entorno. A medida que el robot se mueve y recopila datos sensoriales, las partículas se actualizan y se les asigna una probabilidad basada en cuán bien coinciden con las observaciones reales. Con este enfoque probabilístico, las partículas que se alinean mejor con las lecturas del sensor tienen más peso, lo que aumenta la probabilidad de que se agrupen alrededor de la verdadera posición del robot. De esta manera, el algoritmo nos proporciona una estimación precisa de la ubicación del robot en un mapa.
+
+![image](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/0a65306c-aa1c-4dc1-b147-e345d331573a)

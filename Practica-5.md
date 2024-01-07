@@ -4,6 +4,8 @@ Para el desarrollo de esta práctica, nos hemos centrado principalmente en la im
 
 ![image](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/0a65306c-aa1c-4dc1-b147-e345d331573a)
 
+### Desarollo y complicaciones del algoritmo  
+
 Para el diesño de este algortimo hemos seguido los siguientes pasos:
 
 1. Creacion de N particulas de forma aleatoria en el mapa evitando particulas fuera de nustros limites de 400x400  
@@ -20,3 +22,7 @@ Para intentar reducir tiempos de computo, hemos utilizado varias herramientas:
 En primer lugar se nos dio un mapa reducido que disminuía el tiempo de computo de la generación de láseres virtuales. Por otra parte para reducir también  este tiempo en nuestro láseres virtuales solo simulamos un numero X de rayos distribuidos en los 180 rayos de láser que suele tener nuestro robot. A pesar de esto, dado el elevado numero de partículas y por tanto numero de láseres que simular el coste computacional seguía siendo muy alto e impedía el buen funcionamiento de la localización.  
 Dada esta situación y para poder aumentar la cantidad de partículas usamos la biblioteca de multiprocessing de python que permite simular el uso de thread a traves de paralelismo.  
 En mi caso he usado esta herramienta solo para el computo, para evitar el paso de múltiples argumentos a los procesos que dificultaba mas su uso y solo con esto conseguí ya un buen funcionamiento de la localización. Mas tarde intente utilizar de nuevo esta herramienta para la comparación de los láseres pero el coste de crear estos "hilos" era mayor que el coste de comparar dichos láseres y ralentizaba el funcionamiento de la practica.
+
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/2af5784f-fbd9-45dc-ba8d-bba2984f59ab
+
+

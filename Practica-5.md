@@ -3,3 +3,20 @@
 Para el desarrollo de esta práctica, nos hemos centrado principalmente en la implementación del algoritmo de Monte Carlo para la localización, utilizando el sensor láser del robot y métodos probabilísticos. Este algoritmo se basa en el concepto de mantener un conjunto de partículas (hipótesis) que representan posibles ubicaciones del robot en el entorno. A medida que el robot se mueve y recopila datos sensoriales, las partículas se actualizan y se les asigna una probabilidad basada en cuán bien coinciden con las observaciones reales. Con este enfoque probabilístico, las partículas que se alinean mejor con las lecturas del sensor tienen más peso, lo que aumenta la probabilidad de que se agrupen alrededor de la verdadera posición del robot. De esta manera, el algoritmo nos proporciona una estimación precisa de la ubicación del robot en un mapa.
 
 ![image](https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/0a65306c-aa1c-4dc1-b147-e345d331573a)
+
+Para el diesño de este algortimo hemos seguido los siguientes pasos:
+
+1. Creacion de N particulas de forma aleatoria en el mapa evitando particulas fuera de nustros limites de 400x400  
+2. Generar ovimiento del robot y de las particulas a su misma vez y siguiendo el mismo movimiento aunque añadiendo una pequeña dispersion que evita la superposicion de particulas y una mejor relocalizacion.  
+3. Creacion de laseres virtuales y comparacion con laser del robot(referencia) para calcular los pesos correpondientes de cada particula  
+4. Desaparicion de particulas de menor peso sustituidas por particulas parecidas a aquellas de mayor peso eneradas gracias a un error aleatorio sumado a la posicion de las particulas de mayor peso.
+
+Gracias a ets ealgortimo las particulas van agrupandose en zonas con mayor probabilidad de ser la posicion real del robot acabando todas ellas alderredor una zona que debería ser cercana a la posicion del robot.
+
+Durante el desarollo de la practica me he dado cuenta de que la localizacion prontia del robpt puede depender mucho de la primera generacion de particulas sobretodo debido a la orientación que estas adquieran ya que una partícula cercana al robot pero con orientacion completamente opuesta adquirirá muy poco peso y en cambio una lejana pero que observe unas medidas semejantes puede adquirir mayor peso.  
+He detectado que en este problema también influye mucho el hecho de no haber implementado mayor movimiento del robot que una navegación en círculos constantes, aun asi a pesar de que en algunas pruebas las partículas se amontonen en una posición no muy prometedora si se deja el suficiente tiempo las partículas se van desplazando y encontrando una posición mejor.  
+Para intentar evitar este caso he aumentado el numero de partículas lo máximo posible que permitiera al programa funcionar de manera correcta sin fallos por un tiempo de computación muy alto.  
+Para intentar reducir tiempos de computo, hemos utilizado varias herramientas:  
+En primer lugar se nos dio un mapa reducido que disminuía el tiempo de computo de la generación de láseres virtuales. Por otra parte para reducir también  este tiempo en nuestro láseres virtuales solo simulamos un numero X de rayos distribuidos en los 180 rayos de láser que suele tener nuestro robot. A pesar de esto, dado el elevado numero de partículas y por tanto numero de láseres que simular el coste computacional seguía siendo muy alto e impedía el buen funcionamiento de la localización.  
+Dada esta situación y para poder aumentar la cantidad de partículas usamos la biblioteca de multiprocessing de python que permite simular el uso de thread a traves de paralelismo.  
+En mi caso he usado esta herramienta solo para el computo, para evitar el paso de múltiples argumentos a los procesos que dificultaba mas su uso y solo con esto conseguí ya un buen funcionamiento de la localización. Mas tarde intente utilizar de nuevo esta herramienta para la comparación de los láseres pero el coste de crear estos "hilos" era mayor que el coste de comparar dichos láseres y ralentizaba el funcionamiento de la practica.

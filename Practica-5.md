@@ -27,6 +27,11 @@ https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/2af5784f-fbd9-45d
 
 En este primer video observamos el caso ideal en el que una particula se genera cercana y bien orientada y por tanto el tiempo de localizacion es bastante bajo.
 
-https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/5a7ce3d7-b5fc-43ef-8fdc-fe45d4ba3685
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/5a7ce3d7-b5fc-43ef-8fdc-fe45d4ba3685  
+
 
 En el segundo vídeo la partículas ya no están en posiciones tan ideales y por tanto tarda mas en localizarse pero poco a poco se van re localizando y llegando al objetivo 
+
+https://github.com/nicogmon/Practicas_Rob_Mov/assets/102520722/d9ae6c1c-6a4a-46cd-a986-fe9280238f2b
+
+
